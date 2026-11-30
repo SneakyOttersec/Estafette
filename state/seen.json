@@ -10,7 +10,7 @@
     },
     "https://posts.specterops.io/": {
       "feed": "https://specterops.io/feed/",
-      "baseline": "2026-11-19T15:19:36+00:00"
+      "baseline": "2026-11-25T23:26:21+00:00"
     },
     "https://blog.xpnsec.com/": {
       "feed": "https://blog.xpnsec.com/rss.xml",
@@ -50,7 +50,7 @@
     },
     "https://decoder.cloud/": {
       "feed": "https://decoder.cloud/feed/",
-      "baseline": "2026-05-08T08:38:25+00:00"
+      "baseline": "2026-11-24T16:48:33+00:00"
     },
     "https://tyranidslair.blogspot.com/": {
       "feed": "https://www.tiraniddo.dev/feeds/posts/default",
@@ -78,7 +78,7 @@
     },
     "https://blog.netspi.com/": {
       "feed": "https://www.netspi.com/feed/",
-      "baseline": "2026-11-20T20:54:17+00:00"
+      "baseline": "2026-11-24T17:48:58+00:00"
     },
     "https://secret.club/": {
       "feed": "https://secret.club/feed.xml",
@@ -94,7 +94,7 @@
     },
     "https://googleprojectzero.blogspot.com/": {
       "feed": "https://projectzero.google/feed.xml",
-      "baseline": "2026-11-13T08:00:00+00:00"
+      "baseline": "2026-11-23T08:00:00+00:00"
     },
     "https://www.ctus.io/": {
       "feed": "https://thecontractor.io/rss/",
@@ -154,7 +154,7 @@
     },
     "https://www.trustedsec.com/blog/": {
       "feed": "https://trustedsec.com/feed.rss",
-      "baseline": "2026-11-19T05:00:00+00:00"
+      "baseline": "2026-11-24T05:00:00+00:00"
     },
     "https://www.outflank.nl/blog/": {
       "feed": "https://www.outflank.nl/blog/feed/"
@@ -169,7 +169,7 @@
     },
     "https://www.praetorian.com/blog/": {
       "feed": "https://www.praetorian.com/feed/",
-      "baseline": "2026-11-19T22:03:34+00:00"
+      "baseline": "2026-11-24T21:16:56+00:00"
     },
     "https://mez0.cc/": {
       "feed": "https://mez0.cc/rss.xml",
@@ -229,7 +229,7 @@
     },
     "https://blog.zsec.uk/": {
       "feed": "https://blog.zsec.uk/rss/",
-      "baseline": "2026-11-22T16:02:18+00:00"
+      "baseline": "2026-11-28T23:41:00+00:00"
     },
     "https://www.zerodayinitiative.com/blog": {
       "feed": "https://www.thezdi.com/blog?format=rss",
@@ -245,11 +245,11 @@
     },
     "https://securelist.com/": {
       "feed": "https://securelist.com/feed/",
-      "baseline": "2026-11-23T10:00:43+00:00"
+      "baseline": "2026-11-25T09:00:35+00:00"
     },
     "https://research.checkpoint.com/": {
       "feed": "https://research.checkpoint.com/feed/",
-      "baseline": "2026-11-23T15:16:27+00:00"
+      "baseline": "2026-11-30T14:54:33+00:00"
     },
     "https://www.sentinelone.com/labs/": {
       "feed": "https://www.sentinelone.com/feed/?post_type=labs",
@@ -257,11 +257,11 @@
     },
     "https://blog.talosintelligence.com/": {
       "feed": "https://blog.talosintelligence.com/rss/",
-      "baseline": "2026-11-19T19:00:00+00:00"
+      "baseline": "2026-11-25T19:00:00+00:00"
     },
     "https://unit42.paloaltonetworks.com/": {
       "feed": "https://unit42.paloaltonetworks.com/feed/",
-      "baseline": "2026-11-20T22:00:25+00:00"
+      "baseline": "2026-11-25T15:00:09+00:00"
     },
     "https://maxkersten.nl/": {
       "feed": "https://maxkersten.nl/feed/",
@@ -289,7 +289,7 @@
     },
     "https://www.schneier.com/": {
       "feed": "https://www.schneier.com/feed/",
-      "baseline": "2026-11-23T12:00:54+00:00"
+      "baseline": "2026-11-30T12:03:29+00:00"
     },
     "https://thedfirreport.com/": {
       "feed": "https://thedfirreport.com/feed/",
@@ -309,7 +309,7 @@
     },
     "https://www.huntress.com/blog": {
       "feed": "https://www.huntress.com/blog/rss.xml",
-      "baseline": "2026-11-23T15:00:00+00:00"
+      "baseline": "2026-11-25T08:00:00+00:00"
     },
     "https://www.welivesecurity.com/en/": {
       "feed": "https://www.welivesecurity.com/en/feed/",
@@ -325,11 +325,11 @@
     },
     "https://blog.intigriti.com/": {
       "feed": "https://blog.intigriti.com/feed/",
-      "baseline": "2026-11-19T00:00:00+00:00"
+      "baseline": "2026-11-27T00:00:00+00:00"
     },
     "https://positive.security/blog": {
       "feed": "https://positive.security/blog/rss.xml",
-      "baseline": "2025-05-07T15:30:00+00:00"
+      "baseline": "2026-11-27T11:00:00+00:00"
     },
     "https://sensepost.com/blog/": {
       "feed": "https://sensepost.com/rss.xml",
@@ -341,11 +341,11 @@
     },
     "https://www.pentestpartners.com/security-blog/": {
       "feed": "https://www.pentestpartners.com/feed/",
-      "baseline": "2026-11-20T00:01:00+00:00"
+      "baseline": "2026-11-25T10:46:24+00:00"
     },
     "https://blog.compass-security.com/": {
       "feed": "https://blog.compass-security.com/feed/",
-      "baseline": "2026-11-03T08:00:00+00:00"
+      "baseline": "2026-11-25T08:04:51+00:00"
     },
     "https://www.arneswinnen.net/": {
       "feed": "https://www.arneswinnen.net/feed/"
@@ -364,11 +364,11 @@
     },
     "https://thisweekin4n6.com/": {
       "feed": "https://thisweekin4n6.com/feed/",
-      "baseline": "2026-11-22T12:13:18+00:00"
+      "baseline": "2026-11-29T11:32:10+00:00"
     },
     "https://cocomelonc.github.io/": {
       "feed": "https://cocomelonc.github.io/feed.xml",
-      "baseline": "2026-11-18T19:00:00+00:00"
+      "baseline": "2026-11-26T23:00:00+00:00"
     },
     "https://modexp.wordpress.com/": {
       "feed": "https://modexp.wordpress.com/feed/",
@@ -420,7 +420,7 @@
     },
     "https://ricardojoserf.github.io/": {
       "feed": "https://ricardojoserf.github.io/feed.xml",
-      "baseline": "2026-10-29T00:00:00+00:00"
+      "baseline": "2026-11-30T00:00:00+00:00"
     },
     "https://oddvar.moe/": {
       "feed": "https://oddvar.moe/feed/",
@@ -444,7 +444,7 @@
     },
     "https://blog.quarkslab.com/": {
       "feed": "https://blog.quarkslab.com/feeds/all.atom.xml",
-      "baseline": "2026-10-26T23:00:00+00:00"
+      "baseline": "2026-11-25T23:00:00+00:00"
     },
     "https://doar-e.github.io/": {
       "feed": "https://doar-e.github.io/feeds/atom.xml",
@@ -539,7 +539,7 @@
     },
     "https://vulncheck.com/blog": {
       "feed": "https://vulncheck.com/feed/blog/atom.xml",
-      "baseline": "2026-11-20T00:00:00+00:00"
+      "baseline": "2026-11-27T00:00:00+00:00"
     },
     "https://labs.bishopfox.com/tech-blog": {
       "feed": "https://labs.bishopfox.com/tech-blog/rss.xml",
@@ -555,7 +555,7 @@
     },
     "https://blog.didierstevens.com/": {
       "feed": "https://blog.didierstevens.com/feed/",
-      "baseline": "2026-11-22T10:59:11+00:00"
+      "baseline": "2026-11-27T13:05:43+00:00"
     },
     "https://security.googleblog.com/": {
       "feed": "https://security.googleblog.com/atom.xml",
@@ -610,7 +610,7 @@
     },
     "https://certitude.consulting/blog/en/": {
       "feed": "https://certitude.consulting/blog/en/feed/",
-      "baseline": "2026-11-16T08:30:00+00:00"
+      "baseline": "2026-11-26T08:05:00+00:00"
     },
     "https://dfir.ch/posts/": {
       "feed": "https://dfir.ch/posts/index.xml",
@@ -650,11 +650,11 @@
     },
     "https://blog.syss.com/": {
       "feed": "https://blog.syss.com/feed.xml",
-      "baseline": "2026-11-18T04:00:00+00:00"
+      "baseline": "2026-11-27T07:00:00+00:00"
     },
     "https://www.x41-dsec.de/lab/advisories/": {
       "feed": "https://x41-dsec.de/feed.xml",
-      "baseline": "2026-11-17T00:00:00+00:00"
+      "baseline": "2026-11-23T00:00:00+00:00"
     },
     "https://www.n00py.io/": {
       "feed": "https://www.n00py.io/feed/",
@@ -673,7 +673,7 @@
     },
     "https://www.wiz.io/blog": {
       "feed": "https://www.wiz.io/blog/rss.xml",
-      "baseline": "2026-11-23T14:46:19+00:00"
+      "baseline": "2026-11-30T13:01:02+00:00"
     },
     "https://blog.christophetd.fr/": {
       "feed": "https://blog.christophetd.fr/feed/",
@@ -9997,6 +9997,282 @@
       "title": "Introducing the Wiz AI Security Agent: Find Hidden Risks | Wiz Blog",
       "slug": "introducing-wiz-ai-security-agent",
       "date_processed": "2026-11-23",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://specterops.io/blog/2026/11/25/beyond-branch-protection-understanding-github-attack-paths/": {
+      "title": "Beyond Branch Protection: Understanding GitHub Attack Paths",
+      "slug": "beyond-branch-protection-understanding-github-attack-paths",
+      "date_processed": "2026-11-30",
+      "source": "https://posts.specterops.io/"
+    },
+    "https://decoder.cloud/2026/11/24/an-8088-640-kb-of-ram-and-a-really-bad-idea/": {
+      "title": "An 8088, 640 KB of RAM and a Really Bad Idea",
+      "slug": "an-8088-640-kb-of-ram-and-a-really-bad-idea",
+      "date_processed": "2026-11-30",
+      "source": "https://decoder.cloud/"
+    },
+    "https://www.netspi.com/blog/executive-blog/penetration-testing-as-a-service/ai-agents-vs-experts-what-the-data-says-for-2027/": {
+      "title": "AI Agents vs Experts: What the Data Says for 2027",
+      "slug": "ai-agents-vs-experts-what-the-data-says-for-2027",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.netspi.com/"
+    },
+    "https://projectzero.google/2026/11/virtualbox-process-hardening.html": {
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What's a Single Bit Between Friends?",
+      "slug": "virtualbox-process-hardeninghtml",
+      "date_processed": "2026-11-30",
+      "source": "https://googleprojectzero.blogspot.com/"
+    },
+    "https://trustedsec.com/blog/fastx-in-a-box": {
+      "title": "FastX in a Box: Using Docker to Find Where a Pre-Auth RCE Lived (and…",
+      "slug": "fastx-in-a-box",
+      "date_processed": "2026-11-30",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://www.praetorian.com/blog/cve-2026-119618-2/": {
+      "title": "Understanding the Root Cause of CVE‑2026‑119618",
+      "slug": "cve-2026-119618-2",
+      "date_processed": "2026-11-30",
+      "source": "https://www.praetorian.com/blog/"
+    },
+    "https://blog.zsec.uk/ludus-mde-mdi/": {
+      "title": "Setting up MDE and MDI with Ludus",
+      "slug": "ludus-mde-mdi",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.zsec.uk/"
+    },
+    "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/": {
+      "title": "Preinstalled Android malware: what businesses need to know",
+      "slug": "122093",
+      "date_processed": "2026-11-30",
+      "source": "https://securelist.com/"
+    },
+    "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/": {
+      "title": "30th November – Threat Intelligence Report",
+      "slug": "30th-november-threat-intelligence-report",
+      "date_processed": "2026-11-30",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/": {
+      "title": "Volant Manticore: Flying Under the Radar",
+      "slug": "volant-manticore-flying-under-the-radar",
+      "date_processed": "2026-11-30",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
+      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+      "slug": "oh-is-it-thanksgiving-i-hadnt-noticed",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/": {
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "slug": "the-great-escape-tradecraft-insights-from-an-agentic-swarm",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/": {
+      "title": "Securing Grandma's groceries with Pierre Cadieux",
+      "slug": "securing-grandmas-groceries-with-pierre-cadieux",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://unit42.paloaltonetworks.com/ai-threat-horizon/": {
+      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+      "slug": "ai-threat-horizon",
+      "date_processed": "2026-11-30",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/": {
+      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+      "slug": "cve-2026-123633-nginx-http2-vulnerability",
+      "date_processed": "2026-11-30",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/": {
+      "title": "Recent Trends and Tactics of Agentic AI Attacks",
+      "slug": "autonomous-ai-agent-threat-campaigns",
+      "date_processed": "2026-11-30",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html": {
+      "title": "Reclaiming AI for the Public Good",
+      "slug": "reclaiming-ai-for-the-public-goodhtml",
+      "date_processed": "2026-11-30",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html": {
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "slug": "friday-squid-blogging-giant-squid-in-newfoundlandhtml",
+      "date_processed": "2026-11-30",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html": {
+      "title": "Recent Outages Have Economic Causes",
+      "slug": "recent-outages-have-economic-causeshtml",
+      "date_processed": "2026-11-30",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html": {
+      "title": "Tracking Incidents of Hacking Using AI Tools",
+      "slug": "tracking-incidents-of-hacking-using-ai-toolshtml",
+      "date_processed": "2026-11-30",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html": {
+      "title": "We Get the Infrastructure We Pay For",
+      "slug": "we-get-the-infrastructure-we-pay-forhtml",
+      "date_processed": "2026-11-30",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365": {
+      "title": "Three Attacks, Zero Exploits in Microsoft 365",
+      "slug": "three-attacks-zero-exploits-microsoft-365",
+      "date_processed": "2026-11-30",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-242-november-2026": {
+      "title": "Intigriti Bug Bytes #242 - November 2026 🚀",
+      "slug": "intigriti-bug-bytes-242-november-2026",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.intigriti.com/"
+    },
+    "https://positive.security/blog/svdb": {
+      "title": "SVDB: A structured database for better vulnerability management",
+      "slug": "svdb",
+      "date_processed": "2026-11-30",
+      "source": "https://positive.security/blog"
+    },
+    "https://positive.security/blog/banking-ai-xss": {
+      "title": "Banking AI XSS: The exploit is in the payment reference",
+      "slug": "banking-ai-xss",
+      "date_processed": "2026-11-30",
+      "source": "https://positive.security/blog"
+    },
+    "https://www.pentestpartners.com/security-blog/allow-list-the-web-application-firewall-waf-for-your-web-app-test/": {
+      "title": "Allow-list the Web Application Firewall (WAF) for your web app test",
+      "slug": "allow-list-the-web-application-firewall-waf-for-your-web-app-test",
+      "date_processed": "2026-11-30",
+      "source": "https://www.pentestpartners.com/security-blog/"
+    },
+    "https://blog.compass-security.com/2026/11/pwn2own-tokyo-2026-alpine-ilx-f511/": {
+      "title": "Pwn2Own Tokyo 2026 – Alpine iLX-F511",
+      "slug": "pwn2own-tokyo-2026-alpine-ilx-f511",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.compass-security.com/"
+    },
+    "https://thisweekin4n6.com/2026/11/29/week-48-2026/": {
+      "title": "Week 48 – 2026",
+      "slug": "week-48-2026",
+      "date_processed": "2026-11-30",
+      "source": "https://thisweekin4n6.com/"
+    },
+    "https://cocomelonc.github.io/malware/2026/11/26/malware-cryptography-47.html": {
+      "title": "Malware and cryptography 47 - encrypt/decrypt payload via Trivium. Simple C example.",
+      "slug": "malware-cryptography-47html",
+      "date_processed": "2026-11-30",
+      "source": "https://cocomelonc.github.io/"
+    },
+    "https://ricardojoserf.github.io/wpsplinter/": {
+      "title": "WPSplinter PoC - Rooting my router over the air",
+      "slug": "wpsplinter",
+      "date_processed": "2026-11-30",
+      "source": "https://ricardojoserf.github.io/"
+    },
+    "http://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html": {
+      "title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
+      "slug": "ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercionhtml",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.quarkslab.com/"
+    },
+    "https://www.vulncheck.com/blog/coturn-banner-grab-memory-leak": {
+      "title": "Threat Hunting Using Memory Leaks in Banner Grabs",
+      "slug": "coturn-banner-grab-memory-leak",
+      "date_processed": "2026-11-30",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce": {
+      "title": "Easy File Uploader for Joomla: It's Right There in the Name",
+      "slug": "easy-file-uploader-unauthenticated-upload-to-rce",
+      "date_processed": "2026-11-30",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/ai-has-changed-vulncheck": {
+      "title": "AI Has Changed VulnCheck",
+      "slug": "ai-has-changed-vulncheck",
+      "date_processed": "2026-11-30",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/credential-harvesting": {
+      "title": "Attackers Exploit CVEs to Harvest Credentials",
+      "slug": "credential-harvesting",
+      "date_processed": "2026-11-30",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://blog.didierstevens.com/2026/11/27/rad-pro-random-number-generator/": {
+      "title": "Rad Pro Random Number Generator",
+      "slug": "rad-pro-random-number-generator",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.didierstevens.com/"
+    },
+    "https://certitude.consulting/blog/en/der-standard-reports-bsi-and-certitude-uncover-security-gaps-in-childrens-smartwatches/": {
+      "title": "Der Standard reports: BSI and Certitude uncover security gaps in children’s smartwatches",
+      "slug": "der-standard-reports-bsi-and-certitude-uncover-security-gaps-in-childrens-smartwatches",
+      "date_processed": "2026-11-30",
+      "source": "https://certitude.consulting/blog/en/"
+    },
+    "https://certitude.consulting/blog/en/kids-smartwatches-the-bsi-and-certitude-run-the-security-check/": {
+      "title": "Kids’ Smartwatches: The BSI and Certitude Run the Security Check",
+      "slug": "kids-smartwatches-the-bsi-and-certitude-run-the-security-check",
+      "date_processed": "2026-11-30",
+      "source": "https://certitude.consulting/blog/en/"
+    },
+    "https://blog.syss.com/posts/tracerip/": {
+      "title": "How to Bypass Readout Protection on a Microcontroller",
+      "slug": "tracerip",
+      "date_processed": "2026-11-30",
+      "source": "https://blog.syss.com/"
+    },
+    "https://x41-dsec.de/security/research/job/news/2026/11/23/langchain/": {
+      "title": "X41 Audited LangChain",
+      "slug": "langchain",
+      "date_processed": "2026-11-30",
+      "source": "https://www.x41-dsec.de/lab/advisories/"
+    },
+    "https://www.wiz.io/blog/wiz-at-reinvent-2026": {
+      "title": "Wiz at re:Invent: Secure AI Agents at Machine Speed | Wiz Blog",
+      "slug": "wiz-at-reinvent-2026",
+      "date_processed": "2026-11-30",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/introducing-wiz-adr": {
+      "title": "Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context",
+      "slug": "introducing-wiz-adr",
+      "date_processed": "2026-11-30",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/what-wiz-agents-are-thankful-for": {
+      "title": "What Wiz Agents are Thankful For | Wiz Blog",
+      "slug": "what-wiz-agents-are-thankful-for",
+      "date_processed": "2026-11-30",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn": {
+      "title": "Inside Agentic Offensive Frameworks: Intent IDs",
+      "slug": "agentic-offensive-frameworks-intent-ids-artex-cairn",
+      "date_processed": "2026-11-30",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways": {
+      "title": "FedRAMP VDR & VER Event: Key Takeaways | Wiz Blog",
+      "slug": "fedramp-vdr-ver-event-key-takeaways",
+      "date_processed": "2026-11-30",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-openai-codex-integration": {
+      "title": "Wiz & OpenAI Bring Cloud Context into Agentic Remediation | Wiz Blog",
+      "slug": "wiz-openai-codex-integration",
+      "date_processed": "2026-11-30",
       "source": "https://www.wiz.io/blog"
     }
   }
