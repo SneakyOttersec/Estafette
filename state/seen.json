@@ -10,7 +10,7 @@
     },
     "https://posts.specterops.io/": {
       "feed": "https://specterops.io/feed/",
-      "baseline": "2026-11-25T23:26:21+00:00"
+      "baseline": "2026-12-07T13:00:00+00:00"
     },
     "https://blog.xpnsec.com/": {
       "feed": "https://blog.xpnsec.com/rss.xml",
@@ -78,7 +78,7 @@
     },
     "https://blog.netspi.com/": {
       "feed": "https://www.netspi.com/feed/",
-      "baseline": "2026-11-24T17:48:58+00:00"
+      "baseline": "2026-12-03T14:00:00+00:00"
     },
     "https://secret.club/": {
       "feed": "https://secret.club/feed.xml",
@@ -150,11 +150,11 @@
     },
     "https://blog.trailofbits.com/": {
       "feed": "https://blog.trailofbits.com/index.xml",
-      "baseline": "2026-11-06T12:00:00+00:00"
+      "baseline": "2026-12-01T18:30:00+00:00"
     },
     "https://www.trustedsec.com/blog/": {
       "feed": "https://trustedsec.com/feed.rss",
-      "baseline": "2026-11-24T05:00:00+00:00"
+      "baseline": "2026-12-03T14:00:00+00:00"
     },
     "https://www.outflank.nl/blog/": {
       "feed": "https://www.outflank.nl/blog/feed/"
@@ -201,7 +201,7 @@
     },
     "https://www.hexacorn.com/blog/": {
       "feed": "https://www.hexacorn.com/blog/feed/",
-      "baseline": "2026-11-21T23:26:45+00:00"
+      "baseline": "2026-12-05T00:45:56+00:00"
     },
     "https://blog.deeb.ch/": {
       "feed": "https://blog.deeb.ch/feed.xml",
@@ -213,7 +213,7 @@
     },
     "https://tldrsec.com/": {
       "feed": "https://rss.beehiiv.com/feeds/xgTKUmMmUm.xml",
-      "baseline": "2026-11-19T15:30:00+00:00"
+      "baseline": "2026-12-03T15:30:00+00:00"
     },
     "https://klezvirus.github.io/": {
       "feed": "https://klezvirus.github.io/feed.xml",
@@ -229,7 +229,7 @@
     },
     "https://blog.zsec.uk/": {
       "feed": "https://blog.zsec.uk/rss/",
-      "baseline": "2026-11-28T23:41:00+00:00"
+      "baseline": "2026-12-05T11:31:04+00:00"
     },
     "https://www.zerodayinitiative.com/blog": {
       "feed": "https://www.thezdi.com/blog?format=rss",
@@ -245,11 +245,11 @@
     },
     "https://securelist.com/": {
       "feed": "https://securelist.com/feed/",
-      "baseline": "2026-11-25T09:00:35+00:00"
+      "baseline": "2026-12-03T07:00:00+00:00"
     },
     "https://research.checkpoint.com/": {
       "feed": "https://research.checkpoint.com/feed/",
-      "baseline": "2026-11-30T14:54:33+00:00"
+      "baseline": "2026-12-07T15:08:54+00:00"
     },
     "https://www.sentinelone.com/labs/": {
       "feed": "https://www.sentinelone.com/feed/?post_type=labs",
@@ -257,11 +257,11 @@
     },
     "https://blog.talosintelligence.com/": {
       "feed": "https://blog.talosintelligence.com/rss/",
-      "baseline": "2026-11-25T19:00:00+00:00"
+      "baseline": "2026-12-03T19:00:00+00:00"
     },
     "https://unit42.paloaltonetworks.com/": {
       "feed": "https://unit42.paloaltonetworks.com/feed/",
-      "baseline": "2026-11-25T15:00:09+00:00"
+      "baseline": "2026-12-03T23:00:13+00:00"
     },
     "https://maxkersten.nl/": {
       "feed": "https://maxkersten.nl/feed/",
@@ -273,7 +273,7 @@
     },
     "https://blog.includesecurity.com/": {
       "feed": "https://blog.includesecurity.com/feed/",
-      "baseline": "2026-11-09T18:02:41+00:00"
+      "baseline": "2026-11-30T17:48:27+00:00"
     },
     "https://spaceraccoon.dev/": {
       "feed": "https://spaceraccoon.dev/feed.xml",
@@ -289,7 +289,7 @@
     },
     "https://www.schneier.com/": {
       "feed": "https://www.schneier.com/feed/",
-      "baseline": "2026-11-30T12:03:29+00:00"
+      "baseline": "2026-12-07T12:03:20+00:00"
     },
     "https://thedfirreport.com/": {
       "feed": "https://thedfirreport.com/feed/",
@@ -305,11 +305,11 @@
     },
     "https://www.elastic.co/security-labs": {
       "feed": "https://www.elastic.co/security-labs/feed/",
-      "baseline": "2026-08-11T00:00:00+00:00"
+      "baseline": "2026-12-07T15:30:00+00:00"
     },
     "https://www.huntress.com/blog": {
       "feed": "https://www.huntress.com/blog/rss.xml",
-      "baseline": "2026-11-25T08:00:00+00:00"
+      "baseline": "2026-12-04T21:00:00+00:00"
     },
     "https://www.welivesecurity.com/en/": {
       "feed": "https://www.welivesecurity.com/en/feed/",
@@ -321,11 +321,11 @@
     },
     "https://blog.doyensec.com/": {
       "feed": "https://blog.doyensec.com/atom.xml",
-      "baseline": "2026-11-11T23:00:00+00:00"
+      "baseline": "2026-11-29T23:00:00+00:00"
     },
     "https://blog.intigriti.com/": {
       "feed": "https://blog.intigriti.com/feed/",
-      "baseline": "2026-11-27T00:00:00+00:00"
+      "baseline": "2026-12-07T00:00:00+00:00"
     },
     "https://positive.security/blog": {
       "feed": "https://positive.security/blog/rss.xml",
@@ -356,7 +356,7 @@
     },
     "https://research.openanalysis.net/": {
       "feed": "https://research.openanalysis.net/feed.xml",
-      "baseline": "2026-11-17T00:00:00+00:00"
+      "baseline": "2026-12-01T00:00:00+00:00"
     },
     "https://aadinternals.com/": {
       "feed": "https://aadinternals.com/index.xml",
@@ -364,11 +364,11 @@
     },
     "https://thisweekin4n6.com/": {
       "feed": "https://thisweekin4n6.com/feed/",
-      "baseline": "2026-11-29T11:32:10+00:00"
+      "baseline": "2026-12-06T08:59:03+00:00"
     },
     "https://cocomelonc.github.io/": {
       "feed": "https://cocomelonc.github.io/feed.xml",
-      "baseline": "2026-11-26T23:00:00+00:00"
+      "baseline": "2026-11-30T23:00:00+00:00"
     },
     "https://modexp.wordpress.com/": {
       "feed": "https://modexp.wordpress.com/feed/",
@@ -444,7 +444,7 @@
     },
     "https://blog.quarkslab.com/": {
       "feed": "https://blog.quarkslab.com/feeds/all.atom.xml",
-      "baseline": "2026-11-25T23:00:00+00:00"
+      "baseline": "2026-11-30T23:00:00+00:00"
     },
     "https://doar-e.github.io/": {
       "feed": "https://doar-e.github.io/feeds/atom.xml",
@@ -539,7 +539,7 @@
     },
     "https://vulncheck.com/blog": {
       "feed": "https://vulncheck.com/feed/blog/atom.xml",
-      "baseline": "2026-11-27T00:00:00+00:00"
+      "baseline": "2026-12-04T00:00:00+00:00"
     },
     "https://labs.bishopfox.com/tech-blog": {
       "feed": "https://labs.bishopfox.com/tech-blog/rss.xml",
@@ -555,7 +555,7 @@
     },
     "https://blog.didierstevens.com/": {
       "feed": "https://blog.didierstevens.com/feed/",
-      "baseline": "2026-11-27T13:05:43+00:00"
+      "baseline": "2026-12-05T00:00:00+00:00"
     },
     "https://security.googleblog.com/": {
       "feed": "https://security.googleblog.com/atom.xml",
@@ -618,7 +618,7 @@
     },
     "https://mgreen27.github.io/": {
       "feed": "https://dfir.au/index.xml",
-      "baseline": "2026-09-28T00:00:00+00:00"
+      "baseline": "2026-12-02T00:00:00+00:00"
     },
     "https://themittenmac.com/blog/": {
       "feed": "https://themittenmac.com/feed/",
@@ -626,7 +626,7 @@
     },
     "https://pberba.github.io/security/": {
       "feed": "https://pberba.github.io/feed.xml",
-      "baseline": "2026-10-20T00:00:00+00:00"
+      "baseline": "2026-12-01T00:00:00+00:00"
     },
     "https://www.mac4n6.com/": {
       "feed": "http://www.mac4n6.com/blog?format=rss",
@@ -673,11 +673,11 @@
     },
     "https://www.wiz.io/blog": {
       "feed": "https://www.wiz.io/blog/rss.xml",
-      "baseline": "2026-11-30T13:01:02+00:00"
+      "baseline": "2026-12-04T13:00:01+00:00"
     },
     "https://blog.christophetd.fr/": {
       "feed": "https://blog.christophetd.fr/feed/",
-      "baseline": "2024-11-28T23:59:27+00:00"
+      "baseline": "2026-12-04T23:41:56+00:00"
     }
   },
   "posts": {
@@ -10274,6 +10274,576 @@
       "slug": "wiz-openai-codex-integration",
       "date_processed": "2026-11-30",
       "source": "https://www.wiz.io/blog"
+    },
+    "https://specterops.io/blog/2026/12/07/aws-attack-paths-in-practice/": {
+      "title": "What AWS Beta Customers Found: Complicated Permissions and Attack Paths in Plain Sight",
+      "slug": "aws-attack-paths-in-practice",
+      "date_processed": "2026-12-07",
+      "source": "https://posts.specterops.io/"
+    },
+    "https://www.netspi.com/blog/executive-blog/penetration-testing-as-a-service/salesforce-secures-the-platform-is-your-salesforce-environment-secure/": {
+      "title": "Salesforce Secures the Platform. Is Your Salesforce Environment Secure?",
+      "slug": "salesforce-secures-the-platform-is-your-salesforce-environment-secure",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.netspi.com/"
+    },
+    "https://www.netspi.com/blog/executive-blog/secure-code-review/validating-cve-findings-at-enterprise-scale-blind-spots-reachability-and-false-negatives/": {
+      "title": "Validating CVE Findings at Enterprise Scale: Blind Spots, Reachability, and False Negatives",
+      "slug": "validating-cve-findings-at-enterprise-scale-blind-spots-reachability-and-false-negatives",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.netspi.com/"
+    },
+    "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/": {
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "slug": "answering-your-questions-about-anthropics-lattice-cryptography-results",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.trailofbits.com/"
+    },
+    "https://trustedsec.com/blog/top-10-blogs-of-2026": {
+      "title": "Top 10 Blogs of 2026",
+      "slug": "top-10-blogs-of-2026",
+      "date_processed": "2026-12-07",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://trustedsec.com/blog/spn-validation": {
+      "title": "SPN Validation",
+      "slug": "spn-validation",
+      "date_processed": "2026-12-07",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/": {
+      "title": "Anti-AI tricks, Part 4",
+      "slug": "anti-ai-tricks-part-4",
+      "date_processed": "2026-12-07",
+      "source": "https://www.hexacorn.com/blog/"
+    },
+    "https://tldrsec.com/p/tldr-sec-356": {
+      "title": "[tl;dr sec] #356 - Honeypots that hack Artex back, Perplexity vs an AI attacker, Testing MCP Servers with Burp Suite",
+      "slug": "tldr-sec-356",
+      "date_processed": "2026-12-07",
+      "source": "https://tldrsec.com/"
+    },
+    "https://blog.zsec.uk/hunting-cves-with-llms/": {
+      "title": "Step Inside The 0day Machine - Hunting CVEs with LLMs",
+      "slug": "hunting-cves-with-llms",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.zsec.uk/"
+    },
+    "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/": {
+      "title": "PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet",
+      "slug": "122145",
+      "date_processed": "2026-12-07",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/": {
+      "title": "Vulnerability landscape in Q3 2026",
+      "slug": "122124",
+      "date_processed": "2026-12-07",
+      "source": "https://securelist.com/"
+    },
+    "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/": {
+      "title": "7th December– Threat Intelligence Report",
+      "slug": "7th-december-threat-intelligence-report",
+      "date_processed": "2026-12-07",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/": {
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "slug": "hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players",
+      "date_processed": "2026-12-07",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://blog.talosintelligence.com/the-good-chocolate/": {
+      "title": "The Good Chocolate",
+      "slug": "the-good-chocolate",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "slug": "countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "slug": "the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/": {
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "slug": "resent-email-phishing-bypass",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "slug": "cryptographic-threat-horizon",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "slug": "neural-override-ai-telegram-rat",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "slug": "bypassing-windows-ppl-pplhost",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "slug": "incident-response-tipping-point",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "slug": "cyberav3ngers-ics-attacks",
+      "date_processed": "2026-12-07",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://blog.includesecurity.com/2026/11/hacking-mcp-servers-with-burp-suite/": {
+      "title": "Hacking MCP Servers with Burp Suite",
+      "slug": "hacking-mcp-servers-with-burp-suite",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.includesecurity.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html": {
+      "title": "Privacy Violations in LLMs",
+      "slug": "privacy-violations-in-llmshtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html": {
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "slug": "friday-squid-blogging-giant-squid-in-newfoundland-2html",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html": {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "slug": "detecting-police-cars-using-wi-fi-and-bluetoothhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": {
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "slug": "nsa-urging-transition-to-post-quantum-cryptographyhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html": {
+      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+      "slug": "uk-forced-to-admit-it-served-apple-with-a-secret-decryption-orderhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html": {
+      "title": "Location Detection Using Quantum Mechanics",
+      "slug": "location-detection-using-quantum-mechanicshtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html": {
+      "title": "A Three-Point Plan for AI Regulation",
+      "slug": "a-three-point-plan-for-ai-regulationhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html": {
+      "title": "Will AI Break Cryptography This Week?",
+      "slug": "will-ai-break-cryptography-this-weekhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd": {
+      "title": "GitHub threat detection: 50 rules for identity and CI/CD",
+      "slug": "github-threat-detection-identity-tokens-cicd",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval": {
+      "title": "AWS incident response: Four workflows with analyst approval",
+      "slug": "aws-remediation-workflows-analyst-approval",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases": {
+      "title": "AI alert triage: When to let agents auto-close SOC cases",
+      "slug": "ai-alert-triage-auto-close-soc-cases",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows": {
+      "title": "Detection rule tuning: Finding 94% noise before analysts do",
+      "slug": "detection-rule-tuning-elastic-workflows",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights": {
+      "title": "Elastic Security 9.6: AlertZero, AI rules, Linux ransomware",
+      "slug": "elastic-security-9-6-release-highlights",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers": {
+      "title": "AI SOC agents in Elastic Security: How AlertZero works",
+      "slug": "ai-soc-agents-alertzero-workers",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp": {
+      "title": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+      "slug": "ai-security-detection-rules-coding-agents-mcp",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents": {
+      "title": "AI agent security: Detect prompt injection in GenAI logs",
+      "slug": "prompt-injection-detection-ai-agents",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage": {
+      "title": "MITRE ATLAS in Elastic Security: AI detection coverage",
+      "slug": "mitre-atlas-elastic-security-detection-coverage",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder": {
+      "title": "Trace OpenShift compliance failures using agent builder",
+      "slug": "openshift-compliance-elastic-agent-builder",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published": {
+      "title": "agent-framework 1.26.1 and 1.26.2: PyPI credential stealer",
+      "slug": "we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex": {
+      "title": "Agentic offensive frameworks: Detecting ARTEX and 4 more",
+      "slug": "agentic-offensive-frameworks-detection-artex",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion": {
+      "title": "CyberStrikeAI hit AWS: 56 API calls in 141 milliseconds",
+      "slug": "cyberstrikeai-aws-cloudtrail-intrusion",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware": {
+      "title": "Linux cryptomining malware: Inside the SANSAR toolkit",
+      "slug": "sansar-linux-cryptomining-malware",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models": {
+      "title": "AI agent session monitoring with embedding models",
+      "slug": "ai-agent-session-monitoring-embedding-models",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/reports/threats-etc-report-november-2026-trouble-with-trust": {
+      "title": "RMM tool abuse and AI-driven attacks: threats etc report",
+      "slug": "threats-etc-report-november-2026-trouble-with-trust",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/windows-endpoint-security-platform-wesp": {
+      "title": "Windows Endpoint Security Platform: Inside wesp.sys",
+      "slug": "windows-endpoint-security-platform-wesp",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/command-injection-zimbra-cve-2026-73570": {
+      "title": "Zimbra command injection vulnerability, CVE-2026-73570",
+      "slug": "command-injection-zimbra-cve-2026-73570",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection": {
+      "title": "php2shell: detecting PHP RCE before a public exploit exists",
+      "slug": "php2shell-php-rce-detection",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/apex-accelerator-malicious-npm-packages": {
+      "title": "Apex Accelerator: Malicious npm packages target Web3 startups",
+      "slug": "apex-accelerator-malicious-npm-packages",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/ai-soc-automation-alertzero": {
+      "title": "AI SOC automation: Inbox zero for your alert queue",
+      "slug": "ai-soc-automation-alertzero",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/elastic-siem-detection-rule-tags": {
+      "title": "Elastic SIEM tags: Providing useful detection context for prioritization",
+      "slug": "elastic-siem-detection-rule-tags",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/linux-endpoint-management-elastic-workflows": {
+      "title": "Linux endpoint management without MDM via Elastic Workflows",
+      "slug": "linux-endpoint-management-elastic-workflows",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/phishing-incident-response-sublime-security": {
+      "title": "Phishing incident response with Elastic and Sublime Security",
+      "slug": "phishing-incident-response-sublime-security",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/cloud-threat-emulation-methodology": {
+      "title": "Cloud threat emulation: A 10-step methodology",
+      "slug": "cloud-threat-emulation-methodology",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/centralized-alert-triage-cross-project-search": {
+      "title": "Centralized alert triage: one SOC, 100 linked projects",
+      "slug": "centralized-alert-triage-cross-project-search",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/malicious-browser-extension-kremlin-banking-malware": {
+      "title": "Malicious browser extension: inside KREMLIN banking malware",
+      "slug": "malicious-browser-extension-kremlin-banking-malware",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/linux-privilege-escalation-detection-framework": {
+      "title": "Linux Detection Engineering - Local Privilege Escalation",
+      "slug": "linux-privilege-escalation-detection-framework",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/why-2026-is-the-year-to-upgrade-to-an-agentic-ai-soc": {
+      "title": "Why 2026 is the Year to Upgrade to an Agentic AI SOC",
+      "slug": "why-2026-is-the-year-to-upgrade-to-an-agentic-ai-soc",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/siem-data-export-comparison": {
+      "title": "SIEM data export: how six vendors compare",
+      "slug": "siem-data-export-comparison",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/kubernetes-audit-logs-container-escape": {
+      "title": "Kubernetes audit logs caught the container escape",
+      "slug": "kubernetes-audit-logs-container-escape",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer": {
+      "title": "Credential harvesting that survives takedowns: REVSTEALER",
+      "slug": "revstealer-credential-harvesting-infostealer",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/memfd-create-linux-fileless-execution": {
+      "title": "Linux Detection Engineering - Fileless Execution",
+      "slug": "memfd-create-linux-fileless-execution",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/dll-search-order-hijacking-elastic-defend": {
+      "title": "Detect DLL search order hijacking with a single field",
+      "slug": "dll-search-order-hijacking-elastic-defend",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/alert-triage-agentic-soc-self-correcting-agents": {
+      "title": "Agentic SOC alert triage: 60% to 92% AI accuracy",
+      "slug": "alert-triage-agentic-soc-self-correcting-agents",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/entity-resolution-identity-scoring-elastic-security": {
+      "title": "Entity definition, identity resolution and entity risk scoring",
+      "slug": "entity-resolution-identity-scoring-elastic-security",
+      "date_processed": "2026-12-07",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.huntress.com/blog/huntress-blue-team-resilient-si": {
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "slug": "huntress-blue-team-resilient-si",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/clickfix-incident-response": {
+      "title": "ClickFix Incident Response: A No-Shame Playbook",
+      "slug": "clickfix-incident-response",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/operation-broken-ledger": {
+      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+      "slug": "operation-broken-ledger",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/device-code-phishing-m365-registrations": {
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+      "slug": "device-code-phishing-m365-registrations",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust": {
+      "title": "AD RMS Part 3: The Forgery Crosses the Trust",
+      "slug": "ad-rms-the-forgery-crosses-the-trust",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention": {
+      "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
+      "slug": "managed-espm-endpoint-attack-prevention",
+      "date_processed": "2026-12-07",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html": {
+      "title": "Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability",
+      "slug": "oneplus-session-takeoverhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.doyensec.com/"
+    },
+    "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses": {
+      "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
+      "slug": "conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.intigriti.com/"
+    },
+    "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks": {
+      "title": "What ARTEX tells us about AI-driven attacks",
+      "slug": "what-artex-tells-us-about-ai-driven-attacks",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.intigriti.com/"
+    },
+    "https://research.openanalysis.net/pavokwiloader/hvnc/rat/stealer/loader/2026/12/01/pavokwiloader.html": {
+      "title": "PavokwiLoader",
+      "slug": "pavokwiloaderhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://research.openanalysis.net/"
+    },
+    "https://thisweekin4n6.com/2026/12/06/week-49-2026/": {
+      "title": "Week 49 – 2026",
+      "slug": "week-49-2026",
+      "date_processed": "2026-12-07",
+      "source": "https://thisweekin4n6.com/"
+    },
+    "https://cocomelonc.github.io/malware/2026/11/30/malware-cryptography-48.html": {
+      "title": "Malware and cryptography 48 - transform and recover payload via Number Theoretic Transform. Simple C example.",
+      "slug": "malware-cryptography-48html",
+      "date_processed": "2026-12-07",
+      "source": "https://cocomelonc.github.io/"
+    },
+    "http://blog.quarkslab.com/how-to-fit-a-truck-in-a-box.html": {
+      "title": "How to fit a Truck In a Box",
+      "slug": "how-to-fit-a-truck-in-a-boxhtml",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.quarkslab.com/"
+    },
+    "https://www.vulncheck.com/blog/openemr-under-siege": {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "slug": "openemr-under-siege",
+      "date_processed": "2026-12-07",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/anthropic-post-quantum-cryptography-breakthrough": {
+      "title": "Anthropic Post-Quantum Cryptography Breakthrough",
+      "slug": "anthropic-post-quantum-cryptography-breakthrough",
+      "date_processed": "2026-12-07",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://blog.didierstevens.com/2026/12/05/trinitite/": {
+      "title": "Trinitite",
+      "slug": "trinitite",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.didierstevens.com/"
+    },
+    "https://blog.didierstevens.com/2026/12/04/update-search-for-compression-py-version-0-0-9/": {
+      "title": "Update: search-for-compression.py Version 0.0.9",
+      "slug": "update-search-for-compression-py-version-0-0-9",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.didierstevens.com/"
+    },
+    "https://blog.didierstevens.com/2026/12/03/overview-of-content-published-in-november-12/": {
+      "title": "Overview of Content Published in November",
+      "slug": "overview-of-content-published-in-november-12",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.didierstevens.com/"
+    },
+    "https://dfir.au/posts/2026/ai_ate_my_autoruns/": {
+      "title": "AI Ate My Autoruns",
+      "slug": "ai_ate_my_autoruns",
+      "date_processed": "2026-12-07",
+      "source": "https://mgreen27.github.io/"
+    },
+    "https://pberba.github.io/security/2026/12/01/applescript-emulation/": {
+      "title": "Using AppleScript Emulation to Analyze Malware Samples",
+      "slug": "applescript-emulation",
+      "date_processed": "2026-12-07",
+      "source": "https://pberba.github.io/security/"
+    },
+    "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available": {
+      "title": "Cloud Remediation & Response Is GA: Contain Cloud Risk Fast | Wiz Blog",
+      "slug": "wiz-cloud-remediation-and-response-generally-available",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility": {
+      "title": "Wiz for PQC Readiness: Cryptographic Inventory & Migration | Wiz Blog",
+      "slug": "wiz-pqc-readiness-cryptographic-agility",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-aidr": {
+      "title": "Wiz AIDR: AI Detection and Response for the Agentic Era | Wiz Blog",
+      "slug": "wiz-aidr",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/introducing-wiz-for-saas-security": {
+      "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
+      "slug": "introducing-wiz-for-saas-security",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-green-agent-generally-available": {
+      "title": "The Wiz Green Agent is GA: AI-Powered Cloud Remediation | Wiz Blog",
+      "slug": "wiz-green-agent-generally-available",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-workstation-sensor-public-preview": {
+      "title": "Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview",
+      "slug": "wiz-workstation-sensor-public-preview",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention": {
+      "title": "Introducing Wiz Cloud Guardrails and Code-to-Cloud Agent | Wiz Blog",
+      "slug": "closing-the-cloud-security-loop-from-detection-to-prevention",
+      "date_processed": "2026-12-07",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://blog.christophetd.fr/cryptopocalypse-or-lack-thereof/": {
+      "title": "Cryptopocalypse (or lack thereof?)",
+      "slug": "cryptopocalypse-or-lack-thereof",
+      "date_processed": "2026-12-07",
+      "source": "https://blog.christophetd.fr/"
     }
   }
 }
