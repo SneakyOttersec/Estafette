@@ -2,7 +2,7 @@
   "sources": {
     "https://rastamouse.me/": {
       "feed": "https://rastamouse.me/rss/",
-      "baseline": "2026-07-28T14:27:46+00:00"
+      "baseline": "2026-12-15T20:40:06+00:00"
     },
     "https://adsecurity.org/": {
       "feed": "https://adsecurity.org/?feed=rss2",
@@ -10,7 +10,7 @@
     },
     "https://posts.specterops.io/": {
       "feed": "https://specterops.io/feed/",
-      "baseline": "2026-12-08T13:00:00+00:00"
+      "baseline": "2026-12-17T17:00:00+00:00"
     },
     "https://blog.xpnsec.com/": {
       "feed": "https://blog.xpnsec.com/rss.xml",
@@ -78,7 +78,7 @@
     },
     "https://blog.netspi.com/": {
       "feed": "https://www.netspi.com/feed/",
-      "baseline": "2026-12-10T02:08:46+00:00"
+      "baseline": "2026-12-16T23:06:27+00:00"
     },
     "https://secret.club/": {
       "feed": "https://secret.club/feed.xml",
@@ -94,7 +94,7 @@
     },
     "https://googleprojectzero.blogspot.com/": {
       "feed": "https://projectzero.google/feed.xml",
-      "baseline": "2026-12-10T08:00:00+00:00"
+      "baseline": "2026-12-18T08:00:00+00:00"
     },
     "https://www.ctus.io/": {
       "feed": "https://thecontractor.io/rss/",
@@ -110,7 +110,7 @@
     },
     "https://tij.me/": {
       "feed": "https://tij.me/feeds/atom.xml",
-      "baseline": "2023-06-07T00:00:00+00:00"
+      "baseline": "2026-12-16T00:00:00+00:00"
     },
     "https://labs.watchtowr.com/": {
       "feed": "https://labs.watchtowr.com/rss/",
@@ -134,7 +134,7 @@
     },
     "https://kyjonin.blogspot.com/": {
       "feed": "https://kyjonin.blogspot.com/feeds/posts/default",
-      "baseline": "2026-01-05T10:46:00+00:00"
+      "baseline": "2026-12-21T10:43:25+00:00"
     },
     "https://blog.p1.gs/": {
       "feed": "https://blog.p1.gs/atom.xml",
@@ -154,7 +154,7 @@
     },
     "https://www.trustedsec.com/blog/": {
       "feed": "https://trustedsec.com/feed.rss",
-      "baseline": "2026-12-10T05:00:00+00:00"
+      "baseline": "2026-12-17T05:00:00+00:00"
     },
     "https://www.outflank.nl/blog/": {
       "feed": "https://www.outflank.nl/blog/feed/"
@@ -181,7 +181,7 @@
     },
     "https://www.blackhillsinfosec.com/blog/": {
       "feed": "https://www.blackhillsinfosec.com/blog/feed/",
-      "baseline": "2026-12-10T21:10:06+00:00"
+      "baseline": "2026-12-16T20:58:16+00:00"
     },
     "https://rhinosecuritylabs.com/blog/": {
       "feed": "https://rhinosecuritylabs.com/blog/feed/",
@@ -201,7 +201,7 @@
     },
     "https://www.hexacorn.com/blog/": {
       "feed": "https://www.hexacorn.com/blog/feed/",
-      "baseline": "2026-12-05T00:45:56+00:00"
+      "baseline": "2026-12-20T00:59:21+00:00"
     },
     "https://blog.deeb.ch/": {
       "feed": "https://blog.deeb.ch/feed.xml",
@@ -213,7 +213,7 @@
     },
     "https://tldrsec.com/": {
       "feed": "https://rss.beehiiv.com/feeds/xgTKUmMmUm.xml",
-      "baseline": "2026-12-10T15:30:00+00:00"
+      "baseline": "2026-12-17T19:01:34+00:00"
     },
     "https://klezvirus.github.io/": {
       "feed": "https://klezvirus.github.io/feed.xml",
@@ -233,7 +233,7 @@
     },
     "https://www.zerodayinitiative.com/blog": {
       "feed": "https://www.thezdi.com/blog?format=rss",
-      "baseline": "2026-12-08T19:38:38+00:00"
+      "baseline": "2026-12-16T17:43:38+00:00"
     },
     "https://h0mbre.github.io/": {
       "feed": "https://h0mbre.github.io/feed.xml",
@@ -241,11 +241,11 @@
     },
     "https://connormcgarr.github.io/": {
       "feed": "https://connormcgarr.github.io/feed.xml",
-      "baseline": "2026-01-16T00:00:00+00:00"
+      "baseline": "2026-12-18T00:00:00+00:00"
     },
     "https://securelist.com/": {
       "feed": "https://securelist.com/feed/",
-      "baseline": "2026-12-14T10:00:49+00:00"
+      "baseline": "2026-12-21T10:00:34+00:00"
     },
     "https://research.checkpoint.com/": {
       "feed": "https://research.checkpoint.com/feed/",
@@ -257,11 +257,11 @@
     },
     "https://blog.talosintelligence.com/": {
       "feed": "https://blog.talosintelligence.com/rss/",
-      "baseline": "2026-12-11T01:30:30+00:00"
+      "baseline": "2026-12-17T19:00:00+00:00"
     },
     "https://unit42.paloaltonetworks.com/": {
       "feed": "https://unit42.paloaltonetworks.com/feed/",
-      "baseline": "2026-12-11T18:38:29+00:00"
+      "baseline": "2026-12-18T15:00:21+00:00"
     },
     "https://maxkersten.nl/": {
       "feed": "https://maxkersten.nl/feed/",
@@ -273,11 +273,11 @@
     },
     "https://blog.includesecurity.com/": {
       "feed": "https://blog.includesecurity.com/feed/",
-      "baseline": "2026-11-30T17:48:27+00:00"
+      "baseline": "2026-12-16T17:56:05+00:00"
     },
     "https://spaceraccoon.dev/": {
       "feed": "https://spaceraccoon.dev/feed.xml",
-      "baseline": "2026-11-15T12:00:00+00:00"
+      "baseline": "2026-12-21T12:00:00+00:00"
     },
     "https://jorianwoltjer.com/": {
       "feed": "https://jorianwoltjer.com/blog/rss.xml",
@@ -289,7 +289,7 @@
     },
     "https://www.schneier.com/": {
       "feed": "https://www.schneier.com/feed/",
-      "baseline": "2026-12-14T17:09:37+00:00"
+      "baseline": "2026-12-21T12:02:10+00:00"
     },
     "https://thedfirreport.com/": {
       "feed": "https://thedfirreport.com/feed/",
@@ -305,11 +305,11 @@
     },
     "https://www.elastic.co/security-labs": {
       "feed": "https://www.elastic.co/security-labs/feed/",
-      "baseline": "2026-12-14T15:30:00+00:00"
+      "baseline": "2026-12-18T23:42:23+00:00"
     },
     "https://www.huntress.com/blog": {
       "feed": "https://www.huntress.com/blog/rss.xml",
-      "baseline": "2026-12-14T14:00:00+00:00"
+      "baseline": "2026-12-21T08:00:00+00:00"
     },
     "https://www.welivesecurity.com/en/": {
       "feed": "https://www.welivesecurity.com/en/feed/",
@@ -325,7 +325,7 @@
     },
     "https://blog.intigriti.com/": {
       "feed": "https://blog.intigriti.com/feed/",
-      "baseline": "2026-12-14T00:00:00+00:00"
+      "baseline": "2026-12-17T00:00:00+00:00"
     },
     "https://positive.security/blog": {
       "feed": "https://positive.security/blog/rss.xml",
@@ -341,7 +341,7 @@
     },
     "https://www.pentestpartners.com/security-blog/": {
       "feed": "https://www.pentestpartners.com/feed/",
-      "baseline": "2026-11-25T10:46:24+00:00"
+      "baseline": "2026-12-17T14:02:29+00:00"
     },
     "https://blog.compass-security.com/": {
       "feed": "https://blog.compass-security.com/feed/",
@@ -364,11 +364,11 @@
     },
     "https://thisweekin4n6.com/": {
       "feed": "https://thisweekin4n6.com/feed/",
-      "baseline": "2026-12-13T11:48:58+00:00"
+      "baseline": "2026-12-20T11:24:57+00:00"
     },
     "https://cocomelonc.github.io/": {
       "feed": "https://cocomelonc.github.io/feed.xml",
-      "baseline": "2026-12-06T23:00:00+00:00"
+      "baseline": "2026-12-16T23:00:00+00:00"
     },
     "https://modexp.wordpress.com/": {
       "feed": "https://modexp.wordpress.com/feed/",
@@ -444,7 +444,7 @@
     },
     "https://blog.quarkslab.com/": {
       "feed": "https://blog.quarkslab.com/feeds/all.atom.xml",
-      "baseline": "2026-11-30T23:00:00+00:00"
+      "baseline": "2026-12-16T23:00:00+00:00"
     },
     "https://doar-e.github.io/": {
       "feed": "https://doar-e.github.io/feeds/atom.xml",
@@ -539,7 +539,7 @@
     },
     "https://vulncheck.com/blog": {
       "feed": "https://vulncheck.com/feed/blog/atom.xml",
-      "baseline": "2026-12-10T00:00:00+00:00"
+      "baseline": "2026-12-17T00:00:00+00:00"
     },
     "https://labs.bishopfox.com/tech-blog": {
       "feed": "https://labs.bishopfox.com/tech-blog/rss.xml",
@@ -634,7 +634,7 @@
     },
     "https://blog.nviso.eu/": {
       "feed": "https://blog.nviso.eu/feed/",
-      "baseline": "2026-12-09T15:42:28+00:00"
+      "baseline": "2026-12-17T10:53:40+00:00"
     },
     "https://pentestlab.blog/": {
       "feed": "https://pentestlab.blog/feed/",
@@ -654,7 +654,7 @@
     },
     "https://www.x41-dsec.de/lab/advisories/": {
       "feed": "https://x41-dsec.de/feed.xml",
-      "baseline": "2026-11-23T00:00:00+00:00"
+      "baseline": "2026-12-21T00:00:00+00:00"
     },
     "https://www.n00py.io/": {
       "feed": "https://www.n00py.io/feed/",
@@ -673,7 +673,7 @@
     },
     "https://www.wiz.io/blog": {
       "feed": "https://www.wiz.io/blog/rss.xml",
-      "baseline": "2026-12-14T18:17:37+00:00"
+      "baseline": "2026-12-17T18:31:22+00:00"
     },
     "https://blog.christophetd.fr/": {
       "feed": "https://blog.christophetd.fr/feed/",
@@ -11347,6 +11347,402 @@
       "title": "Top AWS re:Invent Announcements for Security Teams in 2026",
       "slug": "top-aws-reinvent-announcements-for-security-teams-in-2026",
       "date_processed": "2026-12-14",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://rastamouse.me/detection-engineering-wsb/": {
+      "title": "Detection Engineering with the Windows Sandbox",
+      "slug": "detection-engineering-wsb",
+      "date_processed": "2026-12-21",
+      "source": "https://rastamouse.me/"
+    },
+    "https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/": {
+      "title": "Introducing Manticore, a Go library for Building Security Tools",
+      "slug": "introducing-manticore-a-go-library-for-building-security-tools",
+      "date_processed": "2026-12-21",
+      "source": "https://posts.specterops.io/"
+    },
+    "https://specterops.io/blog/2026/12/16/10-years-10-voices-checkymander-on-a-decade-of-bloodhound/": {
+      "title": "10 Years, 10 Voices: Checkymander on a Decade of BloodHound",
+      "slug": "10-years-10-voices-checkymander-on-a-decade-of-bloodhound",
+      "date_processed": "2026-12-21",
+      "source": "https://posts.specterops.io/"
+    },
+    "https://specterops.io/blog/2026/12/15/macos-offensive-security-tradecraft-course/": {
+      "title": "Introducing macOS Offensive Security Tradecraft",
+      "slug": "macos-offensive-security-tradecraft-course",
+      "date_processed": "2026-12-21",
+      "source": "https://posts.specterops.io/"
+    },
+    "https://www.netspi.com/blog/executive-blog/critical-vulnerability/cisco-secure-firewall-asa-ftd-vpn-web-server-critical-rce-vulnerability-cve-2026-131524/": {
+      "title": "Cisco Secure Firewall ASA & FTD VPN Web Server — Critical RCE Vulnerability (CVE-2026-131524)",
+      "slug": "cisco-secure-firewall-asa-ftd-vpn-web-server-critical-rce-vulnerability-cve-2026-131524",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.netspi.com/"
+    },
+    "https://www.netspi.com/blog/executive-blog/critical-vulnerability/oracle24shell-critical-rce-vulnerability-in-oracle-database-cve-2026-127507/": {
+      "title": "Oracle24Shell: Critical RCE Vulnerability in Oracle Database (CVE-2026-127507)",
+      "slug": "oracle24shell-critical-rce-vulnerability-in-oracle-database-cve-2026-127507",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.netspi.com/"
+    },
+    "https://projectzero.google/2026/12/linux-ip-concurrency.html": {
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "slug": "linux-ip-concurrencyhtml",
+      "date_processed": "2026-12-21",
+      "source": "https://googleprojectzero.blogspot.com/"
+    },
+    "https://tij.me/blog/escalating-to-system-via-a-rasman-vpn-hang-up/": {
+      "title": "Escalating to SYSTEM via a RasMan VPN hang-up",
+      "slug": "escalating-to-system-via-a-rasman-vpn-hang-up",
+      "date_processed": "2026-12-21",
+      "source": "https://tij.me/"
+    },
+    "https://kyjonin.blogspot.com/2026/12/k8s-homelab-for-blueteam-operators.html": {
+      "title": "K8s Homelab for blueteam operators",
+      "slug": "k8s-homelab-for-blueteam-operatorshtml",
+      "date_processed": "2026-12-21",
+      "source": "https://kyjonin.blogspot.com/"
+    },
+    "https://trustedsec.com/blog/getting-started-microsoft-cloud-services": {
+      "title": "Getting Started With Microsoft Cloud Services",
+      "slug": "getting-started-microsoft-cloud-services",
+      "date_processed": "2026-12-21",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins": {
+      "title": "Hello and Goodbye: Extracting WHfB Keys and PINs",
+      "slug": "hello-and-goodbye-extracting-whfb-keys-and-pins",
+      "date_processed": "2026-12-21",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://www.blackhillsinfosec.com/ai-in-threat-hunting/": {
+      "title": "An In Threat Hunting: How to Use AI Before AI Uses You",
+      "slug": "ai-in-threat-hunting",
+      "date_processed": "2026-12-21",
+      "source": "https://www.blackhillsinfosec.com/blog/"
+    },
+    "https://www.hexacorn.com/blog/2026/12/20/solving-practical-problems-with-ai-part-3-renaming-photo-files-using-the-exif-data-adding-timestamp-country-city/": {
+      "title": "Solving practical problems with AI – Part 3 – Renaming photo files using the EXIF data: adding timestamp, country, city",
+      "slug": "solving-practical-problems-with-ai-part-3-renaming-photo-files-using-the-exif-data-adding-timestamp-country-city",
+      "date_processed": "2026-12-21",
+      "source": "https://www.hexacorn.com/blog/"
+    },
+    "https://tldrsec.com/p/tldr-sec-358": {
+      "title": "[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale",
+      "slug": "tldr-sec-358",
+      "date_processed": "2026-12-21",
+      "source": "https://tldrsec.com/"
+    },
+    "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026": {
+      "title": "The Apple Security Update Review for December 2026",
+      "slug": "the-apple-security-update-review-for-december-2026",
+      "date_processed": "2026-12-21",
+      "source": "https://www.zerodayinitiative.com/blog"
+    },
+    "https://connormcgarr.github.io/driver-hot-swap/": {
+      "title": "Windows Internals: Look, Ma, No Reboots! — Inside Driver Hot-Swap",
+      "slug": "driver-hot-swap",
+      "date_processed": "2026-12-21",
+      "source": "https://connormcgarr.github.io/"
+    },
+    "https://securelist.com/structured-approach-to-siem-operations/122372/": {
+      "title": "How to make your SIEM work effectively: a methodology and a checklist",
+      "slug": "122372",
+      "date_processed": "2026-12-21",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/": {
+      "title": "A new Rekoobe backdoor variant targeting Linux",
+      "slug": "122374",
+      "date_processed": "2026-12-21",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/industrial-threat-report-q3-2026/122383/": {
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "slug": "122383",
+      "date_processed": "2026-12-21",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/python-pickle-exploitation/122317/": {
+      "title": "Malicious pickle files: vulnerabilities in Python, AI, and PyInstaller",
+      "slug": "122317",
+      "date_processed": "2026-12-21",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/tr/valleyrat-targets-belarus/122281/": {
+      "title": "Is Silver Fox expanding its reach? ValleyRAT detected in Belarus",
+      "slug": "122281",
+      "date_processed": "2026-12-21",
+      "source": "https://securelist.com/"
+    },
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/": {
+      "title": "Pour one out for our incident response friends",
+      "slug": "pour-one-out-for-our-incident-response-friends",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/": {
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "slug": "bridging-pr-and-cyber-research-with-blake-thompson-heuer",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.talosintelligence.com/"
+    },
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/": {
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "slug": "identity-extortion-cloud-lateral-movement",
+      "date_processed": "2026-12-21",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
+      "title": "The Future of OAuth Threats",
+      "slug": "future-of-oauth-threats",
+      "date_processed": "2026-12-21",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "slug": "open-vsx-solidity-malware-ethereum",
+      "date_processed": "2026-12-21",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/booba-project-extortion/": {
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "slug": "booba-project-extortion",
+      "date_processed": "2026-12-21",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://blog.includesecurity.com/2026/12/cutting-through-the-noise-choosing-the-right-sast-scanner-for-your-team/": {
+      "title": "Cutting Through the Noise: Choosing the Right SAST Scanner for Your Team",
+      "slug": "cutting-through-the-noise-choosing-the-right-sast-scanner-for-your-team",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.includesecurity.com/"
+    },
+    "https://spaceraccoon.dev/from-rgb-to-rce-wireless-keyboard/": {
+      "title": "From RGB to RCE: Hacking a Wireless Keyboard Over the Air",
+      "slug": "from-rgb-to-rce-wireless-keyboard",
+      "date_processed": "2026-12-21",
+      "source": "https://spaceraccoon.dev/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html": {
+      "title": "Meta Spies on Muse Conversations",
+      "slug": "meta-spies-on-muse-conversationshtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html": {
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "slug": "friday-squid-blogging-two-hours-of-squidhtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html": {
+      "title": "AI Used to Recover Shredded Documents",
+      "slug": "ai-used-to-recover-shredded-documentshtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html": {
+      "title": "New Cryptanalytic Results Against ECC",
+      "slug": "new-cryptanalytic-results-against-ecchtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html": {
+      "title": "Hacking the Law",
+      "slug": "hacking-the-lawhtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html": {
+      "title": "AI Recovers Typing from Audio",
+      "slug": "ai-recovers-typing-from-audiohtml",
+      "date_processed": "2026-12-21",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke": {
+      "title": "SUOMIRAT: Rust backdoor distributed via ClickFix & KongTuke",
+      "slug": "suomirat-rust-backdoor-clickfix-kongtuke",
+      "date_processed": "2026-12-21",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections": {
+      "title": "Agentic telemetry: Keep security detections current",
+      "slug": "agentic-telemetry-security-detections",
+      "date_processed": "2026-12-21",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring": {
+      "title": "Auditbeat config for Linux cloud server monitoring",
+      "slug": "auditbeat-linux-cloud-server-monitoring",
+      "date_processed": "2026-12-21",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.huntress.com/blog/ai-agent-governance-human-oversight": {
+      "title": "AI Agent Governance Needs Human Oversight",
+      "slug": "ai-agent-governance-human-oversight",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/2026-rapid-response-rewind": {
+      "title": "Rapid Response Rewind: 2026 Incident Recap",
+      "slug": "2026-rapid-response-rewind",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/tragic-quadrant-everyday-pests": {
+      "title": "Everyday Pests in the Huntress Tragic Quadrant",
+      "slug": "tragic-quadrant-everyday-pests",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/macos-tcc-privacy-controls": {
+      "title": "macOS 27.3 Adds Granular Privacy Controls",
+      "slug": "macos-tcc-privacy-controls",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/inside-lorem-ipsum-loader": {
+      "title": "Inside the Lorem Ipsum Loader",
+      "slug": "inside-lorem-ipsum-loader",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion": {
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "slug": "terminalfix-lure-hands-on-keyboard-intrusion",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/endpoint-security-in-a-macos-world": {
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "slug": "endpoint-security-in-a-macos-world",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/aurora-ransomware": {
+      "title": "Aurora Ransomware: From VPN Access to Encryption",
+      "slug": "aurora-ransomware",
+      "date_processed": "2026-12-21",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us": {
+      "title": "What the CrowdRecon beta taught us",
+      "slug": "what-the-crowdrecon-beta-taught-us",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.intigriti.com/"
+    },
+    "https://www.pentestpartners.com/security-blog/ptps-next-chapter-entering-the-public-markets/": {
+      "title": "PTP's next chapter: entering the public markets",
+      "slug": "ptps-next-chapter-entering-the-public-markets",
+      "date_processed": "2026-12-21",
+      "source": "https://www.pentestpartners.com/security-blog/"
+    },
+    "https://thisweekin4n6.com/2026/12/20/week-51-2026/": {
+      "title": "Week 51 – 2026",
+      "slug": "week-51-2026",
+      "date_processed": "2026-12-21",
+      "source": "https://thisweekin4n6.com/"
+    },
+    "https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html": {
+      "title": "Malware and cryptography 50 - encrypt/decrypt payload with PRINCE. Simple C example.",
+      "slug": "malware-cryptography-50html",
+      "date_processed": "2026-12-21",
+      "source": "https://cocomelonc.github.io/"
+    },
+    "http://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html": {
+      "title": "LinkPi ENC1: You're live... as root",
+      "slug": "linkpi-enc1-youre-live-as-roothtml",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.quarkslab.com/"
+    },
+    "https://www.vulncheck.com/blog/adversarys-perspective": {
+      "title": "A Rare View from the Adversary's Perspective",
+      "slug": "adversarys-perspective",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/cvd-timeline-update-2027": {
+      "title": "Updates to VulnCheckâs coordinated vulnerability disclosure policy",
+      "slug": "cvd-timeline-update-2027",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/netgear-d6400-soapaction-prefix-unauth-root": {
+      "title": "Close Enough: Unauthenticated Root on the NETGEAR D6400",
+      "slug": "netgear-d6400-soapaction-prefix-unauth-root",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/nspm-19-exploit-intelligence": {
+      "title": "NSPM-19: What Federal Agencies Must Do, and Where Exploit & Vulnerability Intelligence Fits",
+      "slug": "nspm-19-exploit-intelligence",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/ictbroadcast-response-php-unauthenticated-sql-injection": {
+      "title": "ICTBroadcast: A Callback With No Caller ID",
+      "slug": "ictbroadcast-response-php-unauthenticated-sql-injection",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/php2shell-package-intelligence": {
+      "title": "From one SBOM line to a patch plan: tracing PHP2Shell through VulnCheck Package Intelligence",
+      "slug": "php2shell-package-intelligence",
+      "date_processed": "2026-12-21",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://blog.nviso.eu/2026/12/17/detection-use-cases-for-github-enterprise/": {
+      "title": "GitHub Enterprise Security: Detecting Repository Compromise",
+      "slug": "detection-use-cases-for-github-enterprise",
+      "date_processed": "2026-12-21",
+      "source": "https://blog.nviso.eu/"
+    },
+    "https://x41-dsec.de/security/job/news/2026/12/21/x41-happy-holidays/": {
+      "title": "Happy Holidays",
+      "slug": "x41-happy-holidays",
+      "date_processed": "2026-12-21",
+      "source": "https://www.x41-dsec.de/lab/advisories/"
+    },
+    "https://x41-dsec.de/news/2026/12/15/nono/": {
+      "title": "X41 Audited nono",
+      "slug": "nono",
+      "date_processed": "2026-12-21",
+      "source": "https://www.x41-dsec.de/lab/advisories/"
+    },
+    "https://www.wiz.io/blog/defending-against-ai-powered-attacks": {
+      "title": "Defending Against AI Threats | Wiz Blog",
+      "slug": "defending-against-ai-powered-attacks",
+      "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz": {
+      "title": "Gemini Titanium: Frontier AI for Penetration Testing | Wiz Blog",
+      "slug": "gemini-titanium-offensive-security-wiz",
+      "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz": {
+      "title": "NSPM-19 & Critical Infrastructure: Securing Cloud with Wiz | Wiz Blog",
+      "slug": "nspm-19-critical-infrastructure-cloud-security-wiz",
+      "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/wiz-workflows-security-automation": {
+      "title": "New in Wiz Workflows: Governed Agentic Remediation | Wiz Blog",
+      "slug": "wiz-workflows-security-automation",
+      "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/break-the-identity-chain": {
+      "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+      "slug": "break-the-identity-chain",
+      "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation": {
+      "title": "NemesIIS Aftermath: Attacker Activity Seen Agentlessly | Wiz Blog",
+      "slug": "nemesiis-aftermath-agentless-post-exploitation",
+      "date_processed": "2026-12-21",
       "source": "https://www.wiz.io/blog"
     }
   }
