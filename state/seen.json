@@ -86,7 +86,7 @@
     },
     "https://adepts.of0x.cc/": {
       "feed": "https://adepts.of0x.cc/feed.xml",
-      "baseline": "2026-09-28T00:00:00+00:00"
+      "baseline": "2026-12-20T00:00:00+00:00"
     },
     "https://dazzyddos.github.io/": {
       "feed": "https://dazzyddos.github.io/feed.xml",
@@ -134,7 +134,7 @@
     },
     "https://kyjonin.blogspot.com/": {
       "feed": "https://kyjonin.blogspot.com/feeds/posts/default",
-      "baseline": "2026-12-21T10:43:25+00:00"
+      "baseline": "2026-12-21T18:57:38+00:00"
     },
     "https://blog.p1.gs/": {
       "feed": "https://blog.p1.gs/atom.xml",
@@ -150,11 +150,11 @@
     },
     "https://blog.trailofbits.com/": {
       "feed": "https://blog.trailofbits.com/index.xml",
-      "baseline": "2026-12-10T12:00:00+00:00"
+      "baseline": "2026-12-23T12:00:00+00:00"
     },
     "https://www.trustedsec.com/blog/": {
       "feed": "https://trustedsec.com/feed.rss",
-      "baseline": "2026-12-17T05:00:00+00:00"
+      "baseline": "2026-12-22T05:00:00+00:00"
     },
     "https://www.outflank.nl/blog/": {
       "feed": "https://www.outflank.nl/blog/feed/"
@@ -245,11 +245,11 @@
     },
     "https://securelist.com/": {
       "feed": "https://securelist.com/feed/",
-      "baseline": "2026-12-21T10:00:34+00:00"
+      "baseline": "2026-12-28T11:00:16+00:00"
     },
     "https://research.checkpoint.com/": {
       "feed": "https://research.checkpoint.com/feed/",
-      "baseline": "2026-12-14T15:52:09+00:00"
+      "baseline": "2026-12-21T17:23:50+00:00"
     },
     "https://www.sentinelone.com/labs/": {
       "feed": "https://www.sentinelone.com/feed/?post_type=labs",
@@ -261,7 +261,7 @@
     },
     "https://unit42.paloaltonetworks.com/": {
       "feed": "https://unit42.paloaltonetworks.com/feed/",
-      "baseline": "2026-12-18T15:00:21+00:00"
+      "baseline": "2026-12-23T23:00:36+00:00"
     },
     "https://maxkersten.nl/": {
       "feed": "https://maxkersten.nl/feed/",
@@ -277,7 +277,7 @@
     },
     "https://spaceraccoon.dev/": {
       "feed": "https://spaceraccoon.dev/feed.xml",
-      "baseline": "2026-12-21T12:00:00+00:00"
+      "baseline": "2026-12-27T12:00:00+00:00"
     },
     "https://jorianwoltjer.com/": {
       "feed": "https://jorianwoltjer.com/blog/rss.xml",
@@ -289,11 +289,11 @@
     },
     "https://www.schneier.com/": {
       "feed": "https://www.schneier.com/feed/",
-      "baseline": "2026-12-21T12:02:10+00:00"
+      "baseline": "2026-12-28T12:03:41+00:00"
     },
     "https://thedfirreport.com/": {
       "feed": "https://thedfirreport.com/feed/",
-      "baseline": "2026-08-24T14:28:41+00:00"
+      "baseline": "2026-12-14T14:44:06+00:00"
     },
     "https://www.volexity.com/blog/": {
       "feed": "https://www.volexity.com/feed/",
@@ -305,11 +305,11 @@
     },
     "https://www.elastic.co/security-labs": {
       "feed": "https://www.elastic.co/security-labs/feed/",
-      "baseline": "2026-12-18T23:42:23+00:00"
+      "baseline": "2026-12-22T15:20:07+00:00"
     },
     "https://www.huntress.com/blog": {
       "feed": "https://www.huntress.com/blog/rss.xml",
-      "baseline": "2026-12-21T08:00:00+00:00"
+      "baseline": "2026-12-28T00:00:00+00:00"
     },
     "https://www.welivesecurity.com/en/": {
       "feed": "https://www.welivesecurity.com/en/feed/",
@@ -325,7 +325,7 @@
     },
     "https://blog.intigriti.com/": {
       "feed": "https://blog.intigriti.com/feed/",
-      "baseline": "2026-12-17T00:00:00+00:00"
+      "baseline": "2026-12-26T00:00:00+00:00"
     },
     "https://positive.security/blog": {
       "feed": "https://positive.security/blog/rss.xml",
@@ -341,7 +341,7 @@
     },
     "https://www.pentestpartners.com/security-blog/": {
       "feed": "https://www.pentestpartners.com/feed/",
-      "baseline": "2026-12-17T14:02:29+00:00"
+      "baseline": "2026-12-22T15:15:57+00:00"
     },
     "https://blog.compass-security.com/": {
       "feed": "https://blog.compass-security.com/feed/",
@@ -364,11 +364,11 @@
     },
     "https://thisweekin4n6.com/": {
       "feed": "https://thisweekin4n6.com/feed/",
-      "baseline": "2026-12-20T11:24:57+00:00"
+      "baseline": "2026-12-27T11:24:31+00:00"
     },
     "https://cocomelonc.github.io/": {
       "feed": "https://cocomelonc.github.io/feed.xml",
-      "baseline": "2026-12-16T23:00:00+00:00"
+      "baseline": "2026-12-25T03:00:00+00:00"
     },
     "https://modexp.wordpress.com/": {
       "feed": "https://modexp.wordpress.com/feed/",
@@ -436,7 +436,7 @@
     },
     "https://adnanthekhan.com/": {
       "feed": "https://adnanthekhan.com/rss.xml",
-      "baseline": "2026-03-03T00:00:00+00:00"
+      "baseline": "2026-12-27T10:00:00+00:00"
     },
     "https://cedowens.medium.com/": {
       "feed": "https://medium.com/feed/@cedowens",
@@ -444,7 +444,7 @@
     },
     "https://blog.quarkslab.com/": {
       "feed": "https://blog.quarkslab.com/feeds/all.atom.xml",
-      "baseline": "2026-12-16T23:00:00+00:00"
+      "baseline": "2026-12-21T23:00:00+00:00"
     },
     "https://doar-e.github.io/": {
       "feed": "https://doar-e.github.io/feeds/atom.xml",
@@ -539,7 +539,7 @@
     },
     "https://vulncheck.com/blog": {
       "feed": "https://vulncheck.com/feed/blog/atom.xml",
-      "baseline": "2026-12-17T00:00:00+00:00"
+      "baseline": "2026-12-22T00:00:00+00:00"
     },
     "https://labs.bishopfox.com/tech-blog": {
       "feed": "https://labs.bishopfox.com/tech-blog/rss.xml",
@@ -642,7 +642,7 @@
     },
     "https://blog.scrt.ch/": {
       "feed": "https://blog.scrt.ch/feed/",
-      "baseline": "2026-10-06T07:32:41+00:00"
+      "baseline": "2026-12-23T14:30:01+00:00"
     },
     "https://labs.nettitude.com/new": {
       "feed": "https://labs.nettitude.com/feed/",
@@ -673,7 +673,7 @@
     },
     "https://www.wiz.io/blog": {
       "feed": "https://www.wiz.io/blog/rss.xml",
-      "baseline": "2026-12-17T18:31:22+00:00"
+      "baseline": "2026-12-23T16:46:14+00:00"
     },
     "https://blog.christophetd.fr/": {
       "feed": "https://blog.christophetd.fr/feed/",
@@ -11743,6 +11743,228 @@
       "title": "NemesIIS Aftermath: Attacker Activity Seen Agentlessly | Wiz Blog",
       "slug": "nemesiis-aftermath-agentless-post-exploitation",
       "date_processed": "2026-12-21",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://adepts.of0x.cc/SharePoint-RCE-KB50002870/": {
+      "title": "Playing with patch diffing: achieving RCE from KB5002870 (SharePoint) |",
+      "slug": "sharepoint-rce-kb50002870",
+      "date_processed": "2026-12-28",
+      "source": "https://adepts.of0x.cc/"
+    },
+    "https://kyjonin.blogspot.com/2026/12/translating-sysmon-mental-models-to.html": {
+      "title": "Translating Sysmon Mental Models to Linux auditd: A reference for future posts",
+      "slug": "translating-sysmon-mental-models-tohtml",
+      "date_processed": "2026-12-28",
+      "source": "https://kyjonin.blogspot.com/"
+    },
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/": {
+      "title": "Build a cryptographic inventory with Cryptogrep",
+      "slug": "its-10-pm-do-you-know-what-your-crypto-is-doing",
+      "date_processed": "2026-12-28",
+      "source": "https://blog.trailofbits.com/"
+    },
+    "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/": {
+      "title": "Escaping the Lean web editor's sandbox",
+      "slug": "escaping-the-lean-web-editors-sandbox",
+      "date_processed": "2026-12-28",
+      "source": "https://blog.trailofbits.com/"
+    },
+    "https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm": {
+      "title": "TrustedSec | An Unauthenticated ZTP Server, a Hash Hashcat Couldn't…",
+      "slug": "an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm",
+      "date_processed": "2026-12-28",
+      "source": "https://www.trustedsec.com/blog/"
+    },
+    "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/": {
+      "title": "Key C2 communication methods",
+      "slug": "122579",
+      "date_processed": "2026-12-28",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/operation-system-vulnerability-management/122477/": {
+      "title": "How we built OS vulnerability detection logic in Kaspersky VM",
+      "slug": "122477",
+      "date_processed": "2026-12-28",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/": {
+      "title": "Inside the Verus-Ethereum bridge exploit",
+      "slug": "122509",
+      "date_processed": "2026-12-28",
+      "source": "https://securelist.com/"
+    },
+    "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/": {
+      "title": "Can a fruit fly detect vishing?",
+      "slug": "122441",
+      "date_processed": "2026-12-28",
+      "source": "https://securelist.com/"
+    },
+    "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/": {
+      "title": "21st December– Threat Intelligence Report",
+      "slug": "21st-december-threat-intelligence-report",
+      "date_processed": "2026-12-28",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/": {
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "slug": "one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis",
+      "date_processed": "2026-12-28",
+      "source": "https://research.checkpoint.com/"
+    },
+    "https://unit42.paloaltonetworks.com/2026-insights-wrapped/": {
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "slug": "2026-insights-wrapped",
+      "date_processed": "2026-12-28",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/": {
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "slug": "dnssec-insights-acm-ccs-2026",
+      "date_processed": "2026-12-28",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/": {
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "slug": "defense-against-agentic-offensive-frameworks",
+      "date_processed": "2026-12-28",
+      "source": "https://unit42.paloaltonetworks.com/"
+    },
+    "https://spaceraccoon.dev/the-storm-is-here-to-stay/": {
+      "title": "The Storm is Here to Stay: Applications of LLMs in Cybersecurity Tooling (AAAI-26 AICS Keynote)",
+      "slug": "the-storm-is-here-to-stay",
+      "date_processed": "2026-12-28",
+      "source": "https://spaceraccoon.dev/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html": {
+      "title": "Backdoor in Debian Linux",
+      "slug": "backdoor-in-debian-linuxhtml",
+      "date_processed": "2026-12-28",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html": {
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "slug": "friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-californiahtml",
+      "date_processed": "2026-12-28",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html": {
+      "title": "Anthropic's 222 Cryptography Research Results",
+      "slug": "anthropics-222-cryptography-research-resultshtml",
+      "date_processed": "2026-12-28",
+      "source": "https://www.schneier.com/"
+    },
+    "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html": {
+      "title": "Anthropic's Offer to Fund Biology Research",
+      "slug": "anthropics-offer-to-fund-biology-researchhtml",
+      "date_processed": "2026-12-28",
+      "source": "https://www.schneier.com/"
+    },
+    "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/": {
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "slug": "crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware",
+      "date_processed": "2026-12-28",
+      "source": "https://thedfirreport.com/"
+    },
+    "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse": {
+      "title": "Using NVIDIA OpenShell & Elastic Security to hunt AI agent abuse",
+      "slug": "nvidia-openshell-ai-agent-abuse",
+      "date_processed": "2026-12-28",
+      "source": "https://www.elastic.co/security-labs"
+    },
+    "https://www.huntress.com/blog/halo2shell-halopsa": {
+      "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+      "slug": "halo2shell-halopsa",
+      "date_processed": "2026-12-28",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/an-msp-incident-response-playbook": {
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "slug": "an-msp-incident-response-playbook",
+      "date_processed": "2026-12-28",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc": {
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "slug": "global-kerberos-spn-krbdsvc",
+      "date_processed": "2026-12-28",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.huntress.com/blog/declassified-apac-follow-the-money": {
+      "title": "Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring",
+      "slug": "declassified-apac-follow-the-money",
+      "date_processed": "2026-12-28",
+      "source": "https://www.huntress.com/blog"
+    },
+    "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026": {
+      "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
+      "slug": "intigriti-bug-bytes-243-december-2026",
+      "date_processed": "2026-12-28",
+      "source": "https://blog.intigriti.com/"
+    },
+    "https://www.pentestpartners.com/security-blog/all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug/": {
+      "title": "All I want for Christmas is a secure Bluetooth butt plug",
+      "slug": "all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug",
+      "date_processed": "2026-12-28",
+      "source": "https://www.pentestpartners.com/security-blog/"
+    },
+    "https://thisweekin4n6.com/2026/12/27/week-52-2026/": {
+      "title": "Week 52 – 2026",
+      "slug": "week-52-2026",
+      "date_processed": "2026-12-28",
+      "source": "https://thisweekin4n6.com/"
+    },
+    "https://cocomelonc.github.io/malware/2026/12/25/malware-cryptography-52.html": {
+      "title": "Malware and cryptography 52 - Möbius transform and algebraic normal form of S-boxes. Simple C and Python examples.",
+      "slug": "malware-cryptography-52html",
+      "date_processed": "2026-12-28",
+      "source": "https://cocomelonc.github.io/"
+    },
+    "https://cocomelonc.github.io/malware/2026/12/18/malware-cryptography-51.html": {
+      "title": "Malware and cryptography 51 - encrypt/decrypt payload with Goldwasser-Micali. Simple C example.",
+      "slug": "malware-cryptography-51html",
+      "date_processed": "2026-12-28",
+      "source": "https://cocomelonc.github.io/"
+    },
+    "https://adnanthekhan.com/posts/firebreached/": {
+      "title": "FireBreached - How Google's Jules Could Have Caused a Supply Chain Disaster",
+      "slug": "firebreached",
+      "date_processed": "2026-12-28",
+      "source": "https://adnanthekhan.com/"
+    },
+    "http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html": {
+      "title": "Analysis of a proprietary mesh network protocol",
+      "slug": "analysis-of-a-proprietary-mesh-network-protocolhtml",
+      "date_processed": "2026-12-28",
+      "source": "https://blog.quarkslab.com/"
+    },
+    "https://www.vulncheck.com/blog/canary-pre-exploitation-activity": {
+      "title": "Seeing What Attackers Do Before They Strike: New Canary Features Reveal Targeted Exploitation",
+      "slug": "canary-pre-exploitation-activity",
+      "date_processed": "2026-12-28",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://www.vulncheck.com/blog/hunting-for-artex": {
+      "title": "Hunting for Agentic Offensive Frameworks in VulnCheck Canary Intelligence",
+      "slug": "hunting-for-artex",
+      "date_processed": "2026-12-28",
+      "source": "https://vulncheck.com/blog"
+    },
+    "https://blog.scrt.ch/2026/12/23/hacking-the-camera-that-feeds-your-dog/": {
+      "title": "Hacking the Camera That Feeds Your Dog",
+      "slug": "hacking-the-camera-that-feeds-your-dog",
+      "date_processed": "2026-12-28",
+      "source": "https://blog.scrt.ch/"
+    },
+    "https://www.wiz.io/blog/ai-cyber-incident-trends-data": {
+      "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+      "slug": "ai-cyber-incident-trends-data",
+      "date_processed": "2026-12-28",
+      "source": "https://www.wiz.io/blog"
+    },
+    "https://www.wiz.io/blog/naughty-nice-list-ai-agents": {
+      "title": "Santa's Naughty or Nice List for AI Agents | Wiz Blog",
+      "slug": "naughty-nice-list-ai-agents",
+      "date_processed": "2026-12-28",
       "source": "https://www.wiz.io/blog"
     }
   }
